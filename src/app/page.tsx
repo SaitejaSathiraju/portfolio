@@ -22,7 +22,7 @@ const EXPERIENCES = [
     period: "2025 – Present",
     location: "India",
     current: true,
-    logo: null,
+    logo: "https://media.licdn.com/dms/image/v2/C4D1BAQEhwK-OoPG9wg/company-background_10000/company-background_10000/0/1637935453258/paradigmitgroup_cover?e=2147483647&v=beta&t=6ji8PGxrRvIn1NIXfjxuUEFExgDFomJ80Fr_JsbPZZo",
     initial: "P",
     url: null,
     description:
@@ -48,7 +48,7 @@ const EXPERIENCES = [
     period: "Aug 2025 – Sep 2025",
     location: "Hyderabad, India",
     current: false,
-    logo: "/isro-logo.svg",
+    logo: "/isro-nrsc-logo.jpg",
     initial: "I",
     url: "https://www.nrsc.gov.in",
     description:
@@ -101,7 +101,7 @@ const FEATURED_PROJECTS = [
       "Enterprise time-series forecasting pipeline at ParadigmIT processing millions of rows of financial and operational data. Implements Prophet, SARIMA, and ARIMA with automated model selection and production-ready REST APIs.",
     stack: ["Prophet", "SARIMA", "ARIMA", "Python", "Pandas"],
     color: "from-indigo-500 to-blue-600",
-    partnerLogo: "https://media.licdn.com/dms/image/v2/C4D1BAQEhwK-OoPG9wg/company-background_10000/company-background_10000/0/1584025444192/paradigmit_cover?e=2147483647&v=beta&t=qUGqv8v6mJmz9Y6ZPNS7UBjBjsYX5FyiDqWTwLLCq44",
+    partnerLogo: "https://media.licdn.com/dms/image/v2/C4D1BAQEhwK-OoPG9wg/company-background_10000/company-background_10000/0/1637935453258/paradigmitgroup_cover?e=2147483647&v=beta&t=6ji8PGxrRvIn1NIXfjxuUEFExgDFomJ80Fr_JsbPZZo",
     partnerLabel: "ParadigmIT",
   },
 ];
@@ -368,7 +368,7 @@ export default function Home() {
                 <div className="absolute inset-0 rounded-[28px] bg-gradient-to-br from-blue-100 to-slate-100 dark:from-blue-950/40 dark:to-slate-900" />
                 <div className="absolute inset-[3px] rounded-[25px] overflow-hidden">
                   <Image
-                    src="/profile-photo.jpg"
+                    src="https://media.licdn.com/dms/image/v2/D5603AQF9DEC9_d7gJA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1716036182743?e=1779926400&v=beta&t=ooJ902TqDN_XEmLlOFklaugMjMUGh6J1Jl0X581cRHA"
                     alt="Saiteja Sathiraju"
                     fill
                     sizes="(max-width: 640px) 256px, (max-width: 1024px) 288px, 340px"
@@ -460,10 +460,10 @@ export default function Home() {
             {...reveal(0.1)}
             className="grid grid-cols-3 gap-2 sm:gap-3 px-4 sm:px-6 pb-6"
           >
-            {/* Large left photo — flags at summit */}
+            {/* Large left photo — summit */}
             <div className="col-span-2 relative rounded-xl sm:rounded-2xl overflow-hidden aspect-[16/10]">
               <Image
-                src="/summit-flags.jpg"
+                src="/event-photo-a.jpg"
                 alt="Saiteja Sathiraju at India AI Impact Summit 2026, New Delhi"
                 fill
                 sizes="(max-width: 768px) 100vw, 66vw"
@@ -479,8 +479,8 @@ export default function Home() {
             <div className="flex flex-col gap-2 sm:gap-3">
               <div className="relative rounded-xl sm:rounded-2xl overflow-hidden flex-1">
                 <Image
-                  src="/summit-ap-booth.jpg"
-                  alt="Saiteja at Andhra Pradesh booth, India AI Summit"
+                  src="/event-photo-b.jpg"
+                  alt="Saiteja at India AI Summit 2026"
                   fill
                   sizes="33vw"
                   className="object-cover object-center"
@@ -489,15 +489,15 @@ export default function Home() {
               </div>
               <div className="relative rounded-xl sm:rounded-2xl overflow-hidden flex-1">
                 <Image
-                  src="/tech-bharat-speaking.jpg"
-                  alt="Saiteja speaking at Tech Bharat event"
+                  src="/event-photo-c.jpg"
+                  alt="Saiteja at Tech Bharat event"
                   fill
                   sizes="33vw"
-                  className="object-cover object-[center_20%]"
+                  className="object-cover object-center"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
                 <div className="absolute bottom-2 left-3 text-[11px] font-medium text-white/70">
-                  Tech Bharat · GITAM
+                  Tech Bharat · AI Fellowship
                 </div>
               </div>
             </div>
@@ -727,8 +727,11 @@ export default function Home() {
           <div className="flex gap-3 sm:gap-4">
             {[
               { src: "/summit-openai.jpg", caption: "AI Summit — OpenAI" },
-              { src: "/graduation-cert.jpg", caption: "Certificate · Award" },
               { src: "/summit-ap-booth.jpg", caption: "Andhra Pradesh · AI Summit" },
+              { src: "/professional-photo-1.jpg", caption: "Saiteja Sathiraju" },
+              { src: "/event-photo-d.jpg", caption: "May 2026" },
+              { src: "/professional-photo-2.jpg", caption: "Professional" },
+              { src: "/graduation-cert.jpg", caption: "Certificate · Award" },
             ].map((photo) => (
               <motion.div
                 key={photo.src}
